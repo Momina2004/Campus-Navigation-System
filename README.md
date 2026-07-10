@@ -67,21 +67,21 @@ Total path cost:
 11
 ```
 
-![A* route from Main Gate to Hostel](screenshots/astar route.png)
+![A* route from Main Gate to Hostel](screenshots/astar%20route.png)
 
 ## Visualizations
 
 ### Campus Graph
 
-![Weighted campus navigation graph](screenshots/campus graph.png)
+![Weighted campus navigation graph](screenshots/campus%20graph.png)
 
 ### Nodes Visited
 
-![Nodes visited comparison](screenshots/nodes visited comparison.png)
+![Nodes visited comparison](screenshots/nodes%20visited%20comparison.png)
 
 ### Path Cost
 
-![Path cost comparison](screenshots/path cost comparison.png)
+![Path cost comparison](screenshots/path%20cost%20comparison.png)
 
 ## Requirements
 
