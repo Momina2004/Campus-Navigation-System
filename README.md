@@ -22,7 +22,6 @@ Campus locations are represented as nodes, routes are represented as weighted ed
 Smart-Campus-Navigation/
 ├── campus_navigation.py
 ├── Campus_Navigation.ipynb
-├── AI_OEL_Report.pdf
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
