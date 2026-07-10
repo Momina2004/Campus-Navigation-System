@@ -1,0 +1,10 @@
+Graph,Start,Goal,Algorithm,Path,Depth,Nodes Visited,Path Cost,Execution Time (ms),Peak Memory (KB)
+Small Graph,Main Gate,AI Lab,BFS,Main Gate -> Admin Block -> Library -> CS Department -> AI Lab,4,6,11,0.0563,1.773
+Small Graph,Main Gate,AI Lab,DFS,Main Gate -> Admin Block -> Library -> CS Department -> AI Lab,4,6,11,0.0805,1.305
+Small Graph,Main Gate,AI Lab,A*,Main Gate -> Admin Block -> Library -> CS Department -> AI Lab,4,6,11,0.0886,0.75
+Medium Graph,Main Gate,Masjid,BFS,Main Gate -> Parking -> Cafeteria -> Masjid,3,8,7,0.0342,1.781
+Medium Graph,Main Gate,Masjid,DFS,Main Gate -> Parking -> Cafeteria -> Masjid,3,8,7,0.0552,1.5
+Medium Graph,Main Gate,Masjid,A*,Main Gate -> Parking -> Cafeteria -> Masjid,3,4,7,0.0543,0.859
+Large Graph,Main Gate,Hostel,BFS,Main Gate -> Admin Block -> Medical Room -> Hostel,3,11,14,0.0724,1.695
+Large Graph,Main Gate,Hostel,DFS,Main Gate -> Parking -> Cafeteria -> CS Department -> Library -> Admin Block -> Medical Room -> Hostel,7,8,24,0.0635,1.609
+Large Graph,Main Gate,Hostel,A*,Main Gate -> Parking -> Cafeteria -> Masjid -> Hostel,4,6,11,0.1146,0.867
